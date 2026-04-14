@@ -115,3 +115,8 @@ void binarySearch()
 
     } while ( ulang =='y' || ulang =='y');
 }
+
+int main()
+{
+    input();
+}
