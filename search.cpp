@@ -120,4 +120,5 @@ int main()
 {
     input();
     bublesortarray();
+    display();
 }
