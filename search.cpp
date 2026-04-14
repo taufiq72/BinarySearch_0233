@@ -119,4 +119,5 @@ void binarySearch()
 int main()
 {
     input();
+    bublesortarray();
 }
